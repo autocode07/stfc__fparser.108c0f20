@@ -2796,11 +2796,11 @@ class Bind_Stmt(StmtBase): # R522
     def match(string):
         i = string.find('::')
         if i==-1:
+            lhs, rhs = string.split('::',1)
+        else:
             i = string.find(')')
             if i==-1: return
             lhs, rhs = string[:i], string[i+1:]
-        else:
-            lhs, rhs = string.split('::',1)
         lhs = lhs.rstrip()
         rhs = rhs.lstrip()
         if not lhs or not rhs: return
