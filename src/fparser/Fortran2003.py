@@ -4998,8 +4998,6 @@ class Block_Label_Do_Construct(BlockBase): # R826_1
         end = self.content[-1]
         extra_tab = '  '
         l.append(start.tofortran(tab=tab,isfix=isfix))
-        for item in self.content[1:-1]:
-            l.append(item.tofortran(tab=tab+extra_tab,isfix=isfix))
         if len(self.content)>1:
             l.append(end.tofortran(tab=tab,isfix=isfix))
         return '\n'.join(l)
