@@ -5627,7 +5627,7 @@ items : (Format, Output_Item_List)
         return 'PRINT %s, %s' % tuple(self.items)
 
 
-class Io_Control_Spec_List(SequenceBase): # R913-list
+class Io_Control_Spec_List(): # R913-list
     """
     <io-control-spec-list> is a list taking into account C910, C917, C918
     """
