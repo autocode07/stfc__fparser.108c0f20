@@ -1341,6 +1341,7 @@ string : str
         return StringBase.match(pattern.abs_label, string)
 
     def __int__(self):
+        """TODO: Implement this function"""
         return int(self.string)
 
 ###############################################################################
