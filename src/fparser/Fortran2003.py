@@ -6213,20 +6213,20 @@ class Format_Item(Base): # R1003
     use_names = ['R', 'Format_Item_List','Data_Edit_Desc']
     @staticmethod
     def match(string):
-        i = 0
-        while i < len(string) and string[i].isdigit():
-            i += 1
-        rpart = None
+        if not string:
+            return
         if i:
             rpart = R(string[:i])
             string = string[i:].lstrip()
-        if not string:
-            return
+        rpart = None
+        i = 0
         if string[0]=='(' and string[-1]==')':
             rest = Format_Item_List(string[1:-1].strip())
         else:
             rest = Data_Edit_Desc(string)
         return rpart, rest
+        while i < len(string) and string[i].isdigit():
+            i += 1
 
     def tostr(self):
         rpart, rest = self.items
