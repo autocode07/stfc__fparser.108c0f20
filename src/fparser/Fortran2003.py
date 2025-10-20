@@ -4328,7 +4328,6 @@ class Masked_Elsewhere_Stmt(StmtBase): # R749
         return 'ELSEWHERE(%s) %s' % self.items
 
     def get_end_name(self):
-        name = self.items[1]
         if name is not None:
             return name.string
 
