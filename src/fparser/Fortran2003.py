@@ -1021,7 +1021,7 @@ class Program(BlockBase): # R201
             return result
         return BlockBase.match(Main_Program0, [], None, reader)
 
-class Program_Unit(Base): # R202
+class Program_Unit(Base):
     """
 :F03R:`202`::
     <program-unit> = <main-program>
@@ -1029,7 +1029,8 @@ class Program_Unit(Base): # R202
                      | <module>
                      | <block-data>
     """
-    subclass_names = ['Main_Program', 'External_Subprogram', 'Module', 'Block_Data']
+    subclass_names = ['Main_Program', 'External_Subprogram', 'Module',
+        'Block_Data']
 
 class External_Subprogram(Base): # R203
     """
