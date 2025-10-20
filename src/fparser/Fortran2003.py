@@ -2460,7 +2460,6 @@ class Declaration_Type_Spec(Base): # R502
             return 'CLASS', Derived_Type_Spec(line)
         return
     match = staticmethod(match)
-    def tostr(self): return '%s(%s)' % self.items
 
 class Dimension_Attr_Spec(CALLBase): # R503.d
     """
