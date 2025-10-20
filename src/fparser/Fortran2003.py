@@ -2828,6 +2828,9 @@ class Data_Stmt(StmtBase): # R524
     subclass_names = []
     use_names = ['Data_Stmt_Set']
 
+    def tostr(self):
+        return 'DATA ' + ', '.join(map(str, self.items))
+
     @staticmethod
     def match(string):
         if string[:4].upper()!='DATA':
@@ -2849,9 +2852,6 @@ class Data_Stmt(StmtBase): # R524
             items.append(Data_Stmt_Set(repmap(line[:i+1])))
             line = line[i+1:].lstrip()
         return tuple(items)
-
-    def tostr(self):
-        return 'DATA ' + ', '.join(map(str, self.items))
     
 class Data_Stmt_Set(Base): # R525
     """
