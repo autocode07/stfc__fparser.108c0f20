@@ -884,7 +884,8 @@ class EndStmtBase(StmtBase):
         if name is not None:
             return name.string
 
-def isalnum(c): return c.isalnum() or c=='_'
+def isalnum(c): 
+    return c.isalnum() or c=='_'
 
 class WORDClsBase(Base):
     """
